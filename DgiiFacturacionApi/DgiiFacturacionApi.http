@@ -1,0 +1,6 @@
+@DgiiFacturacionApi_HostAddress = http://localhost:5183
+
+GET {{DgiiFacturacionApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
